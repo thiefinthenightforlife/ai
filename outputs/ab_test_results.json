@@ -1,0 +1,189 @@
+{
+  "summary": {
+    "pre_wins": 4,
+    "post_wins": 0,
+    "ties": 1
+  },
+  "per_prompt": [
+    {
+      "prompt": "Machine learning is",
+      "pre_samples": [
+        {
+          "text": "a process that builds an image of a goal , and then compares the resulting image with the goal 's characteristics . This process is called machine learning , and is used to create complex mathematical models of human behavior .",
+          "score": 0.1851881742477417
+        },
+        {
+          "text": "an important technology for the future of AI , and it has been used by researchers since the late 1990s . However , it is not yet as widely applied as it once was . AI researchers are increasingly interested in the possibility of future applications of AI ,",
+          "score": -0.8875167369842529
+        },
+        {
+          "text": "a scientific discipline . It is a discipline of deep learning , which has been used in machine learning since the 1970s . It has been used to develop computer vision , vision recognition , and general purpose intelligence .",
+          "score": 1.1129359006881714
+        }
+      ],
+      "post_samples": [
+        {
+          "text": "a technique in which a computer learns a mathematical problem from a collection of images , typically by processing them through a series of \" convolutional neural networks \" , which are then repeated in parallel to find the best solution . The algorithm then solves the problem",
+          "score": -1.2407881021499634
+        },
+        {
+          "text": "used in many fields : computer science , biology , mathematics , engineering , economics , engineering , biology , economics , geography , and social sciences . In addition , artificial intelligence ( AI ) has been used in some industries , including medicine , health care , and",
+          "score": -1.6506348848342896
+        },
+        {
+          "text": "a fundamental research discipline in the field of artificial intelligence . It focuses on the analysis of information that is available to machines , and the processing of information that is \" human @-@ made \" . AI researchers have long used artificial intelligence as a model for",
+          "score": -0.28549647331237793
+        }
+      ],
+      "best_pre_index": 2,
+      "best_post_index": 2,
+      "best_pre_score": 1.1129359006881714,
+      "best_post_score": -0.28549647331237793,
+      "winner": "pre"
+    },
+    {
+      "prompt": "The future of AI will",
+      "pre_samples": [
+        {
+          "text": "be determined by what happens to the human brain when it is able to learn from experiences in other people . The brain will not be able to learn from experiences outside of that specific context . AI scientists will see this coming . They will see it as the",
+          "score": -0.991641640663147
+        },
+        {
+          "text": "require the creation of artificial intelligence , which can do what the human brain can do . AI researchers are beginning to realize that there is a limit to how far artificial intelligence can go . They will need to create machines that will be capable of thinking in a",
+          "score": -1.204990267753601
+        },
+        {
+          "text": "depend on the ability to design and deploy effective AI systems . AI researchers , in particular , will need to consider the question of how to design the next generation of intelligent machines , and their applications .",
+          "score": -0.07080501317977905
+        }
+      ],
+      "post_samples": [
+        {
+          "text": "require a paradigm shift , one that is based on the idea that the human brain is a machine .",
+          "score": -0.5275447964668274
+        },
+        {
+          "text": "be determined by the technology in use , not by the rules of AI .",
+          "score": -0.6107707619667053
+        },
+        {
+          "text": "be based on this .",
+          "score": -0.6100748777389526
+        }
+      ],
+      "best_pre_index": 2,
+      "best_post_index": 0,
+      "best_pre_score": -0.07080501317977905,
+      "best_post_score": -0.5275447964668274,
+      "winner": "pre"
+    },
+    {
+      "prompt": "To learn programming, you should",
+      "pre_samples": [
+        {
+          "text": "be able to program . There are many different kinds of programming languages , but one of the most common is \" natural language processing \" . This is the process of processing information in a logical form using a machine learning technique . \" Natural language processing \" is",
+          "score": 0.4753417372703552
+        },
+        {
+          "text": "be able to write programs that are not only very complex , but also very difficult to write . That is why the term \" programming \" was coined in the 1990s .",
+          "score": -0.4191633462905884
+        },
+        {
+          "text": "learn to use the language and the symbols in the language , not the symbols themselves . You should learn to use symbols , not the symbols themselves . You should learn to use symbols . You should learn to use symbols and not the symbols themselves . You should",
+          "score": 0.2523430585861206
+        }
+      ],
+      "post_samples": [
+        {
+          "text": "already know how to use it . You can learn about programs by looking at their source code . There are two types of programming languages , one is programming languages that can be used in conjunction with programming languages and the other is programming languages that have been created",
+          "score": -1.0717557668685913
+        },
+        {
+          "text": "learn about the various components of a program and how to write it .",
+          "score": 0.32063496112823486
+        },
+        {
+          "text": "start by learning a few languages . You can use any language , and some languages are not even considered \" programming languages \" , because it is a relatively new language , so you may not have a very good idea of what a language is , or even",
+          "score": -0.7789618372917175
+        }
+      ],
+      "best_pre_index": 0,
+      "best_post_index": 1,
+      "best_pre_score": 0.4753417372703552,
+      "best_post_score": 0.32063496112823486,
+      "winner": "pre"
+    },
+    {
+      "prompt": "Climate change is a",
+      "pre_samples": [
+        {
+          "text": "large part of the problem and the global threat is growing .",
+          "score": -0.6841769814491272
+        },
+        {
+          "text": "major factor in the spread of disease and death . The human body is one of the few places in the world where the body can withstand extreme temperatures and pressures . The amount of carbon dioxide in the air is the most important factor , and it is estimated",
+          "score": 0.6479406356811523
+        },
+        {
+          "text": "critical factor in the global climate system , affecting weather patterns and livelihoods . In 2010 , the Intergovernmental Panel on Climate Change ( IPCW ) determined that global average temperatures rose by 0 @.@ 12 \u00b0 C ( 0 @.@ 75",
+          "score": 0.4680553674697876
+        }
+      ],
+      "post_samples": [
+        {
+          "text": "major factor in the global warming of the planet . It is believed that the global average temperature is rising rapidly due to human activity . According to the Intergovernmental Panel on Climate Change ( IPCC ) , the increase in global mean temperature has been linked to human",
+          "score": -0.5686925649642944
+        },
+        {
+          "text": "major challenge for the environment and human health . The impact of climate change on human health and well @-@ being is often overlooked . The effects of climate change on human health can be seen in the epidemiology of AML , which is an acute",
+          "score": -0.9504531621932983
+        },
+        {
+          "text": "global threat and is an important factor in the development of the world 's climate . The impacts of global warming are greatest in tropical cyclones , which can cause global average sea levels to rise . Storms are caused by intense heat and cold waves that",
+          "score": -1.5468705892562866
+        }
+      ],
+      "best_pre_index": 1,
+      "best_post_index": 0,
+      "best_pre_score": 0.6479406356811523,
+      "best_post_score": -0.5686925649642944,
+      "winner": "pre"
+    },
+    {
+      "prompt": "What is the meaning of life?",
+      "pre_samples": [
+        {
+          "text": "\"",
+          "score": 0.34352385997772217
+        },
+        {
+          "text": "",
+          "score": 0.5627123713493347
+        },
+        {
+          "text": "",
+          "score": 0.5627123713493347
+        }
+      ],
+      "post_samples": [
+        {
+          "text": "",
+          "score": 0.5627123713493347
+        },
+        {
+          "text": "",
+          "score": 0.5627123713493347
+        },
+        {
+          "text": "",
+          "score": 0.5627123713493347
+        }
+      ],
+      "best_pre_index": 1,
+      "best_post_index": 0,
+      "best_pre_score": 0.5627123713493347,
+      "best_post_score": 0.5627123713493347,
+      "winner": "tie"
+    }
+  ]
+}
